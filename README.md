@@ -28,7 +28,17 @@ I study two decay channels:
 
 Public simulated samples of the **DarkMachines** LHC simulation project: Z′ signal ([to be confirmed: technicolour model, at 2, 2.5, 3, 3.5 and 4 TeV]) and Standard Model background processes (tt̄, W/Z + jets, multijet, single top, among others). Each event contains the 4-momenta of the most energetic objects (jets, b-jets, leptons, photons) and the missing transverse energy. 
 
-The data files (~66 GB) are not stored in this repo. [Where to get them: ]
+The data files (~66 GB) are not stored in this repo. They are public (CC BY 4.0) and can be downloaded from Zenodo: https://zenodo.org/records/3685861 (`bsm.tgz`, 245 MB, and `sm.tgz`, 31 GB).
+
+To run the notebooks, unpack both archives and place the CSV files so that the code finds them under `data/raw/` (a symbolic link to wherever the data is stored also works):
+
+```
+data/raw/
+├── bsm/    Zp_technicol_01_10fb.csv … Zp_technicol_05_10fb.csv   (from bsm.tgz, folder bsm_10fb/)
+└── sm/     ttbar_10fb.csv and the other background files          (from sm.tgz)
+```
+
+The `data/` folder is ignored by git.
 
 ## Plan
 
@@ -52,4 +62,5 @@ Student work in progress. Everything here is draft-quality and may be wrong or s
 ## References
 
 - P. Baldi, K. Cranmer, T. Faucett, P. Sadowski and D. Whiteson, *Parameterized neural networks for high-energy physics*, Eur. Phys. J. C 76 (2016) 235, [arXiv:1601.07913](https://arxiv.org/abs/1601.07913).
-- [Dataset reference: ]
+- T. Aarrestad et al., *The Dark Machines Anomaly Score Challenge: Benchmark Data and Model Independent Event Classification for the Large Hadron Collider*, SciPost Phys. 12 (2022) 043, [arXiv:2105.14027](https://arxiv.org/abs/2105.14027).
+- DarkMachines community, *LHC simulation project* (2020), Zenodo, [doi:10.5281/zenodo.3685861](https://doi.org/10.5281/zenodo.3685861).
