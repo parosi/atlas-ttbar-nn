@@ -34,9 +34,12 @@ To run the notebooks, unpack both archives and place the CSV files so that the c
 
 ```
 data/raw/
-├── bsm/    Zp_technicol_01_10fb.csv … Zp_technicol_05_10fb.csv   (from bsm.tgz, folder bsm_10fb/)
-└── sm/     ttbar_10fb.csv and the other background files          (from sm.tgz)
+├── bsm/full/   Zp_technicol_01_0.3865.csv … Zp_technicol_05_0.00807869999999.csv   (from bsm.tgz, folder bsm_full/)
+└── sm/         ttbar_10fb.csv                                                       (from sm.tgz)
 ```
+
+- **Signal:** the full Monte Carlo samples, 50,000 events per Z′ mass (250,000 in total). The number in each file name is the cross section in pb. `bsm.tgz` also contains a `bsm_10fb/` folder with the first rows of these same files (the events expected in 10 fb⁻¹, only 80 at 4 TeV). It is not used here, and the two should not be combined, because the events would be counted twice.
+- **Background:** SM tt̄ only for now. The file has 5,412,187 events, and the notebook reads the first 500,000.
 
 The `data/` folder is ignored by git.
 
